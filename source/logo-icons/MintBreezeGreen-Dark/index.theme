@@ -1,0 +1,21 @@
+[Icon Theme]
+Name=Mint Breeze Green Dark
+Comment=Breeze with the modern green Mint-KDE logo; folders follow the green accent
+Inherits=breeze-dark,hicolor
+DisplayDepth=32
+Example=folder
+Directories=scalable/places,scalable/apps
+
+[scalable/places]
+Size=256
+MinSize=8
+MaxSize=1024
+Context=Places
+Type=Scalable
+
+[scalable/apps]
+Size=256
+MinSize=8
+MaxSize=1024
+Context=Applications
+Type=Scalable

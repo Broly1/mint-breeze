@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Mint KDE Logo
+Description=A theme with a black background with a Mint KDE logo.
+ModuleName=script
+
+[script]
+ImageDir=/lib/plymouth/themes/mint-kde-logo
+ScriptFile=/lib/plymouth/themes/mint-kde-logo/mint-kde-logo.script

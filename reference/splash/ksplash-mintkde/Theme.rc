@@ -1,0 +1,9 @@
+[KSplash Theme: mintkde]
+Name = Mint KDE Splash Screen
+Description = Linux Mint KDE Splash Screen
+Version = 4.1
+Author = Frédéric Gaudet <fred@linuxmint.com> 
+Homepage = http://www.linuxmint.com
+
+# Theme behaviour settings.
+Engine = KSplashX

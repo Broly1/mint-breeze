@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [ { "Name": "broly" } ],
+        "Category": "",
+        "Description": "Linux Mint for Plasma: green Breeze colours and highlights, Mint Breeze icons (Mint menu logo, Mint-green folders), green splash and the 3D Linux Mint 27 wallpaper",
+        "Id": "org.mintbreezegreen.dark.desktop",
+        "License": "GPL-2.0-or-later",
+        "Name": "Mint Breeze Dark",
+        "Version": "2.0",
+        "Website": ""
+    },
+    "X-Plasma-APIVersion": "2"
+}

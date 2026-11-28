@@ -1,0 +1,9 @@
+# 16-bit 4K master renders: large, rebuilt with source/wall3d.py
+renders/wall_*.png
+renders/v1/
+renders/v2/
+# packed copy of mint-breeze-green/ (build it with: tar -czf mint-breeze-green.tar.gz mint-breeze-green)
+mint-breeze-green.tar.gz
+# Blender autosaves / Python caches
+*.blend1
+__pycache__/
